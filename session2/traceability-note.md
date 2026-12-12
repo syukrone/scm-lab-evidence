@@ -8,13 +8,13 @@
 
 | Branch | issue-1-traceability-template |
 
-| Pull request | #2 https://github.com/YOU/scm-lab-evidence/pull/2 |
+| Pull request | #2 https://github.com/syukrone/scm-lab-evidence/pull/2 |
 
-| Reviewer / review evidence | syukrone, review type (comment), date, link |
+| Reviewer / review evidence | syukrone, review type (comment), 12/12/2026, https://github.com/syukrone/scm-lab-evidence/pull/2#pullrequestreview-6311537730 |
 
-| Merge result | merged into main, merge commit abc1234, date |
+| Merge result | merged into main, merge commit d0e5136, 12/12/2026 |
 
 | Affected files | session2/traceability-note.md |
 
-| Verification | how you checked the acceptance criteria |
+| Verification | review, resolve and merge commit |
 
